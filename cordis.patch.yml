@@ -1,0 +1,12 @@
+# Default bundle entry for local installation.
+# Optional overrides (set before installing, or edit the installed profile copy):
+#   dataDir: absolute path; defaults to ~/.dsh-chatgpt-supervisor
+#   codexExe: absolute path to the native Codex CLI executable
+#   larkCli: absolute path to the Feishu/Lark CLI executable (only for app-bot mode)
+#   feishuWebhookFile: defaults to <dataDir>/feishu-webhook.txt
+- insert:
+    - id: dsh-chatgpt-supervisor
+      name: 'dsh-chatgpt-supervisor'
+      config:
+        maxAutoRepairs: 3
+        feishuAs: 'bot'

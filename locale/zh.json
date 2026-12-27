@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GPT × DSH 实验监督",
+    "description": "在 ChatGPT 原线程里由 GPT 下发实验提示词并独立验收；DSH 负责多轮执行、自检与只读实验档案。",
+    "detail": "docs/DETAIL.md"
+  }
+}

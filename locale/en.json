@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GPT × DSH experiment supervisor",
+    "description": "Lets GPT in its original ChatGPT thread dispatch DSH experiment prompts and independently review results, with read-only execution archives and optional Feishu alerts.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,34 @@
+# Local runtime data: mission state, archives, tokens, logs, notification records
+.dsh-chatgpt-supervisor/
+data/
+archive/
+feishu-webhook.txt
+notifications.jsonl
+state.json
+bridge.json
+supervisor.log
+mcp-calls.jsonl
+*-round-*.events.json
+backups/
+
+# Secrets and local overrides
+.env
+.env.*
+*.local.json
+*.local.yml
+!**/package.json
+!**/package-lock.json
+
+# Dependencies and build residue
+node_modules/
+.pnpm-store/
+dist/
+coverage/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.swp
