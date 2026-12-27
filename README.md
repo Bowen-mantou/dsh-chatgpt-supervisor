@@ -16,6 +16,16 @@
 - **Read-only experiment archive.** A sidebar page in DSH shows every round: verbatim GPT→DSH prompt, DSH's final self-check reply, tool-activity summary and GPT's acceptance record. It is for reviewing execution and learning how GPT writes prompts — not for chatting with GPT.
 - **Local-only bridge.** The MCP launcher talks to the DSH Host plugin over an authenticated loopback port. No cookies, passwords or GPT login tokens are read by the plugin. Model calls for acceptance use the official Codex CLI's existing ChatGPT sign-in.
 
+## Demo
+
+[![Watch the GPT × DSH demo: one sentence, a small game](demo/poster.jpg)](demo/deep-sea-flip-demo.mp4)
+
+▶ **[观看 / 下载完整演示视频：GPT × DSH · 深海翻翻乐（59 秒，1080p，含中文配音）](demo/deep-sea-flip-demo.mp4)**
+
+这段真实工作流演示中，用户只说了一句“做个小游戏”：GPT 把需求写成可验证的规则并交给 DSH；DSH 新建会话、开发并自测一个离线 HTML 翻牌游戏；GPT 回到原线程，根据代码、执行日志、截图和测试记录独立验收（首轮通过，自动返修 0 次）；随后飞书机器人收到验收通知。视频用“验收通过”的案例展示正常路径；可自动返修、用户授权续跑和只读档案的细节见下文。
+
+> 视频仅展示运行过程；示例小游戏的 HTML 源码不包含在本仓库中。
+
 ## Requirements
 
 - **DSH Desktop 0.3.0-rc.2** (Windows; other OSes/unversions untested). DSH plugin APIs are moving quickly; pin the version you validated if possible.
